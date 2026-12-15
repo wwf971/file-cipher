@@ -1,0 +1,54 @@
+[package]
+name = "fcph"
+version = "0.0.1"
+edition = "2024"
+description = "The core of File Cipher: files and folders encrypted into files that tell nothing (no algorithm, no kind of file, no folders), and decrypted with the key alone; many symmetric algorithms; keys made at random; every capability an api"
+
+[dependencies]
+chrono = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+# what rust-apps share (../../../rust-common/AGENTS.md): the error of an answer, the data folder, the Recycle Bin
+common-error = { path = "../../../rust-common/error" }
+common-data-folder = { path = "../../../rust-common/data-folder" }
+# what a job made sent to the Recycle Bin (a file or a folder)
+common-system = { path = "../../../rust-common/system" }
+# the dev server of the command line (fcph serve)
+tiny_http = "0.12"
+
+# the randomness of the system (salts, names, keys made), secrets wiped, tags compared in constant time
+aead = "0.6"
+getrandom = "0.4"
+zeroize = "1"
+subtle = "2"
+unicode-normalization = "0.1"
+
+# a key typed made the key of a file (kdf.rs)
+argon2 = "0.6"
+scrypt = { version = "0.12", default-features = false }
+pbkdf2 = "0.13"
+hkdf = "0.13"
+hmac = "0.13"
+sha2 = "0.11"
+
+# the algorithms (suite.rs): authenticated ciphers
+aes-gcm = "0.11"
+aes-gcm-siv = "0.12"
+ocb3 = "0.2"
+eax = "0.6"
+ccm = "0.6"
+aes-siv = "0.8"
+chacha20poly1305 = "0.11"
+ascon-aead = "0.6"
+deoxys = "0.2"
+# block and stream ciphers, counted (CTR) and authenticated by HMAC, alone or one after another
+cipher = "0.5"
+ctr = "0.10"
+aes = "0.9"
+serpent = "0.6"
+twofish = "0.8"
+camellia = "0.2"
+sm4 = "0.6"
+kuznyechik = "0.9"
+chacha20 = "0.10"
+salsa20 = "0.11"

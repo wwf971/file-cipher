@@ -1,0 +1,18 @@
+# File Cipher (doc/fcph_core.md): the core, which holds every capability (core/, the crate fcph),
+# and the window over it (app/src-tauri/, a Tauri app whose page is app/frontend/).
+[workspace]
+resolver = "2"
+members = ["core", "app/src-tauri"]
+
+[profile.release]
+overflow-checks = true
+opt-level = 3
+lto = "thin"
+strip = true
+
+# ciphers and key stretching are run in debug builds too (the tests, a window developed here):
+# whole files pass through them
+[profile.dev.package."*"]
+opt-level = 3
+[profile.dev.package.fcph]
+opt-level = 2

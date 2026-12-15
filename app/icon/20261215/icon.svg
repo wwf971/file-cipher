@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- File Cipher: a sheet whose lines turn into squares that tell nothing, and the key that turns them back -->
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35c2a4"/>
+      <stop offset="1" stop-color="#0d7f8f"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#ground)"/>
+  <rect x="210" y="180" width="480" height="640" rx="40" fill="#ffffff"/>
+  <g fill="#0d7f8f" fill-opacity="0.55">
+    <rect x="270" y="260" width="360" height="32" rx="16"/>
+    <rect x="270" y="340" width="280" height="32" rx="16"/>
+    <rect x="270" y="420" width="330" height="32" rx="16"/>
+  </g>
+  <g fill="#0d7f8f">
+    <rect x="270" y="520" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="322" y="520" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="374" y="520" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="426" y="520" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="478" y="520" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="530" y="520" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="582" y="520" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="270" y="572" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="322" y="572" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="374" y="572" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="478" y="572" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="530" y="572" width="40" height="40" rx="8" fill-opacity="0.55"/>
+    <rect x="582" y="572" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="270" y="624" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="322" y="624" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="374" y="624" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="426" y="624" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="478" y="624" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="530" y="624" width="40" height="40" rx="8" fill-opacity="0.35"/>
+    <rect x="582" y="624" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="322" y="676" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="374" y="676" width="40" height="40" rx="8" fill-opacity="0.8"/>
+    <rect x="426" y="676" width="40" height="40" rx="8" fill-opacity="0.55"/>
+    <rect x="478" y="676" width="40" height="40" rx="8" fill-opacity="0.55"/>
+    <rect x="530" y="676" width="40" height="40" rx="8" fill-opacity="0.35"/>
+  </g>
+  <g transform="rotate(-45 720 720)">
+    <circle cx="720" cy="610" r="92" fill="#ffffff" fill-opacity="0.35" stroke="#06343b" stroke-width="54"/>
+    <rect x="693" y="690" width="54" height="230" rx="20" fill="#06343b"/>
+    <rect x="740" y="800" width="70" height="44" rx="12" fill="#06343b"/>
+    <rect x="740" y="866" width="52" height="44" rx="12" fill="#06343b"/>
+  </g>
+</svg>
